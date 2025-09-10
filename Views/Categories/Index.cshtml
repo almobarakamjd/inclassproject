@@ -1,0 +1,51 @@
+﻿@model IEnumerable<AspProject.Models.Category>
+@{
+    ViewData["Title"] = "Index";
+}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+
+
+<h1>dllll</h1>
+<a asp-action="Create" class="btn btn-outline-success"> روح سجل كاتيجوري</a>
+<h1>Categories List</h1>
+
+<table class="table table-striped table-boarder">
+    <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Describtion</th>
+        <th> التعديل</th>
+        <th> الحذف</th>
+    </tr>
+
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Id</td>
+            <td>@item.Name</td>
+            <td>@item.Description</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-outline-warning">Edit</a></td>
+            <td>   <form asp-action="delete" method="post" style="display:inline;">
+                   <input type="hidden" name="id" value="@item.Id" />
+                    <button type="submit" class="btn btn-outline-success" onclick="return confirm('ما تعملش كده يبني واتعوذ من الشيطان');"> Delete</button>
+
+               </form></td>
+        </tr>
+
+    }
+
+</table>
+<!-- <form asp-action="Delete"                                          1-  select your action
+                method="post"                                           2- select mothed  
+                style="display:inline;">                                3-  show the form
+                    <input type="hidden"                                4- send the id to server invisible
+                        name="id" value=" item.Id" />                              
+
+                    <button type="submit"                               5- submit the form
+                        class="btn btn-outline-danger">Delete</button>  6- btn shape
+                </form> 
+            && send it by form deleted action posted  displiay style -- mothed hiddin id input -- sumitted button tybe    with any class &&
+            -->     

@@ -1,0 +1,28 @@
+﻿@model IEnumerable<AspProject.Models.employee>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>oooooo</h1>
+
+<h1>Categories List</h1>
+
+<table class="table table-striped table-boarder">
+    <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Describtion</th>
+    </tr>
+
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Id</td>
+            <td>@item.Name</td>
+        </tr>
+
+    }
+
+</table>
