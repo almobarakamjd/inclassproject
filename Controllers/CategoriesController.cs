@@ -37,7 +37,7 @@ namespace AspProject.Controllers
         [HttpGet]
         public IActionResult Edit(int Id)
         {
-            var category = _context.Categories.FirstOrDefault(c => c.Id == Id);
+            var category = _context.Categories.Find(Id);
            
             return View(category);
         }
@@ -52,7 +52,7 @@ namespace AspProject.Controllers
         [HttpGet]
         public IActionResult Delete(int Id)
         {
-            var category = _context.Categories.FirstOrDefault(c => c.Id == Id);
+            var category = _context.Categories.Find(Id);
             return View();
         }
 

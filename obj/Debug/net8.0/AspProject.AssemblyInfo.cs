@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AspProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b01f49fdfc70631d3e4582fdd2796a6447d77481")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8ec45863a5fd263b1f38770f4f67233b22e9b125")]
 [assembly: System.Reflection.AssemblyProductAttribute("AspProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AspProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

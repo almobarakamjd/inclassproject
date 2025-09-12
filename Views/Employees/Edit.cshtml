@@ -1,0 +1,48 @@
+﻿@model AspProject.Models.Employee
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit employee</h1>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label for="Name" class="form-label">Name :</label>
+        <input type="text" class="form-control" id="Name" name="Name" asp-for="Name">
+    </div>
+    <div class="mb-3">
+        <label for="Department" class="form-label">Department :</label>
+        <input type="text" class="form-control" id="Department" name="Department" asp-for="Department">
+    </div>
+    <div class="mb-3">
+        <label for="Email" class="form-label">Email :</label>
+        <input type="email" class="form-control" id="Email" name="Email" asp-for="Email">
+    </div>
+    <div class="mb-3">
+        <label for="Name" class="form-label">Name :</label>
+        <input type="text" class="form-control" id="Name" name="Name" asp-for="Name">
+    </div>
+    <div class="mb-3">
+        <label for="Phone" class="form-label">Phone :</label>
+        <input type="number" class="form-control" id="Phone" name="Phone" asp-for="Phone">
+    </div>
+    <div class="mb-3">
+        <label for="Salary" class="form-label">Salary :</label>
+        <input type="number" class="form-control" id="Salary" name="Salary" asp-for="Salary">
+    </div>
+    <div class="mb-3">
+        <label for="password" class="form-label">password :</label>
+        <input type="text" class="form-control" id="password" name="password" asp-for="password">
+    </div>
+    <div class="mb-3">
+        <label for="userName" class="form-label">userName :</label>
+        <input type="text" class="form-control" id="userName" name="userName" asp-for="userName">
+    </div>
+
+    <div class="btn-group" role="group">
+        <button type="submit" class="btn btn-outline-warning">Save</button>
+        <a asp-action="Index" class="btn btn-light">Back</a>
+    </div>
+</form>

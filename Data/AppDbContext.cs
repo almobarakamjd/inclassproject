@@ -12,7 +12,7 @@ namespace AspProject.Data
 
         }
         public DbSet<AspProject.Models.Category> Categories {get; set;}
-        public DbSet<employee> Employees { get; set; }
+        public DbSet<Employee> Employees { get; set; }
 
     }
 }

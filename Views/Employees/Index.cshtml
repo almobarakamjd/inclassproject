@@ -1,4 +1,4 @@
-﻿@model IEnumerable<AspProject.Models.employee>
+﻿@model IEnumerable<AspProject.Models.Employee>
 
 @{
     ViewData["Title"] = "Index";
@@ -6,14 +6,23 @@
 
 <h1>oooooo</h1>
 
-<h1>Categories List</h1>
+<h1>employees List</h1>
+<a asp-action="Create" class="btn btn-outline-success"> امبلويي جديد </a>
 
 <table class="table table-striped table-boarder">
     <tr>
         <th>#</th>
         <th>Name</th>
-        <th>Describtion</th>
+        <th>Email</th>
+        <th>Department</th>
+        <th>Salary</th>
+    <th>Phone</th>
+            <th>userName</th>
+        <th>Action</th>
+
+
     </tr>
+    <tbody>
 
 
     @foreach (var item in Model)
@@ -21,8 +30,25 @@
         <tr>
             <td>@item.Id</td>
             <td>@item.Name</td>
+                <td>@item.Email</td>
+                <td>@item.Department</td>
+                <td>@item.Salary</td>
+                <td>@item.Phone</td>
+                <td>@item.userName</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-outline-warning">Edit</a>
+                </td>
+                <td>
+                    <form asp-action="delete" method="post" style="display:inline;">
+                        <input type="hidden" name="id" value="@item.Id" />
+                        <button type="submit" class="btn btn-outline-success" onclick="return confirm('ما تعملش كده يبني واتعوذ من الشيطان');"> Delete</button>
+
+                    </form>
+                </td>
+                
         </tr>
 
     }
+    </tbody>
 
 </table>

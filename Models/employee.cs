@@ -2,7 +2,7 @@
 
 namespace AspProject.Models
 {
-    public class employee
+    public class Employee
     {
         [Key]
         public int Id { get; set; }
@@ -11,9 +11,10 @@ namespace AspProject.Models
         public string? Department { get; set; }
         public string? Email { get; set; }
          
-        public string? Phone { get; set; }
+        public int? Phone { get; set; }
          
         public float Salary { get; set; }
-        public int CategoryId { get; internal set; }
+        public required string password { get;  set; }
+        public required string userName { get; set; }
     }
 }
